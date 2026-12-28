@@ -1,4 +1,4 @@
-# Beyond the Bulk Average: simulation code
+# Gradient Vol-II 2027 Article Simulation Code
 
 Code for the two figures in the article *Beyond the Bulk Average: Why Bigger Omics Cohorts Can Miss What Single-Cell Data Exposes*.
 
