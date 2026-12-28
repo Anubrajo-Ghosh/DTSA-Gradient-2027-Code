@@ -128,9 +128,7 @@ Changing `SD = 0.3` to `SD = 0.0` reproduces the second row of the results table
 
 ## Author
 
-**Anubrajo Ghosh**  
-
-Postgraduate and Research Department of Microbiology
-
+**Anubrajo Ghosh**<br>
+Postgraduate and Research Department of Microbiology<br>
 St. Xavier’s College (Autonomous), Kolkata  
 
