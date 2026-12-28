@@ -13,16 +13,16 @@ Code for the two figures in the article *Beyond the Bulk Average: Why Bigger Omi
 
 | File | Description |
 |---|---|
-| `gradient_figures.py` | Runs both simulations and saves the figures |
-| `figure1_composition.png` | Figure 1 (300 DPI, black and white) |
-| `figure2_pseudoreplication.png` | Figure 2 (300 DPI, black and white) |
+| `Figures_for_Gradient_2027.py` | Runs both simulations and saves the figures |
+| `Figure-1_Composition.png` | Figure 1 (300 DPI, black and white) |
+| `Figure-2_Pseudoreplication.png` | Figure 2 (300 DPI, black and white) |
 | `README.md` | This file |
 
 ## How to run
 
 ```bash
 pip install numpy scipy matplotlib
-python gradient_figures.py
+python Figures_for_Gradient_2027.py
 ```
 
 The script writes the two PNG files to the current folder, overwriting any with the same names, and prints the summary numbers.
@@ -40,7 +40,7 @@ count  ~ Poisson(lambda)
 
 This gives mean `mu` and variance `mu + mu^2 / theta`. A smaller `theta` means more variation between cells. No extra zero-inflation is added.
 
-## Simulation 1: composition change
+## Simulation 1: Composition Change
 
 One gene, two samples of 10,000 cells each, theta = 2.
 
@@ -59,11 +59,11 @@ The "bulk mean" is the average count over all cells. This is a simplification: i
 | Other cells | 2.02 | 0.97 |
 | All cells (bulk) | 2.81 | 5.77 |
 
-![Figure 1](figure1_composition.png)
+![Figure 1](Figure-1_Composition.png)
 
 *Both cell groups fall, while the bulk average rises.*
 
-## Simulation 2: pseudoreplication
+## Simulation 2: Pseudoreplication
 
 2,000 independent genes. For each gene:
 
@@ -92,13 +92,13 @@ Since there is no true group difference, every p < 0.05 is a false positive. A w
 
 With no differences between donors, the cell-level test behaves as expected. The inflation comes from ignoring variation between donors.
 
-![Figure 2](figure2_pseudoreplication.png)
+![Figure 2](Figure-2_Pseudoreplication.png)
 
 *p-value histograms. The dashed line marks the expected count per bin if p-values are uniform.*
 
 ## Try it yourself
 
-Edit these values in `gradient_figures.py`:
+Edit these values in `Figures_for_Gradient_2027.py`:
 
 | Parameter | Meaning | Default |
 |---|---|---|
@@ -121,10 +121,16 @@ Changing `SD = 0.3` to `SD = 0.0` reproduces the second row of the results table
 
 ## Background reading
 
-- Squair, J. W., et al. (2021). Confronting false discoveries in single-cell differential expression. *Nature Communications, 12*, 5692. https://doi.org/10.1038/s41467-021-25960-2
-- Svensson, V. (2020). Droplet scRNA-seq is not zero-inflated. *Nature Biotechnology, 38*, 147–150. https://doi.org/10.1038/s41587-019-0379-5
+1. Squair, J. W., et al. (2021). Confronting false discoveries in single-cell differential expression. *Nature Communications*, 12, 5692. [DOI](https://doi.org/10.1038/s41467-021-25960-2)
+2. Svensson, V. (2020). Droplet scRNA-seq is not zero-inflated. *Nature Biotechnology*, 38, 147–150. [DOI](https://doi.org/10.1038/s41587-019-0379-5)
+
+---
 
 ## Author
 
-Anubrajo Ghosh
-Postgraduate and Research Department of Microbiology, St. Xavier's College (Autonomous), Kolkata
+**Anubrajo Ghosh**  
+
+Postgraduate and Research Department of Microbiology
+
+St. Xavier’s College (Autonomous), Kolkata  
+
