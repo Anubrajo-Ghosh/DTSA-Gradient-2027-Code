@@ -33,7 +33,7 @@ Tested with Python 3.12.3, NumPy 2.5.4, SciPy 1.18.1 and Matplotlib 3.11.2. The 
 
 Counts follow a negative binomial distribution, generated as a gamma–Poisson mixture:
 
-```
+```text
 λ ~ Gamma(shape = θ, scale = μ / θ)
 count ~ Poisson(λ)
 ```
