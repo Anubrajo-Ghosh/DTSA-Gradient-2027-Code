@@ -34,15 +34,15 @@ Tested with Python 3.12.3, NumPy 2.5.4, SciPy 1.18.1 and Matplotlib 3.11.2. The 
 Counts follow a negative binomial distribution, generated as a gamma–Poisson mixture:
 
 ```
-lambda ~ Gamma(shape = theta, scale = mu / theta)
-count  ~ Poisson(lambda)
+λ ~ Gamma(shape = θ, scale = μ / θ)
+count ~ Poisson(λ)
 ```
 
-This gives mean `mu` and variance `mu + mu^2 / theta`. A smaller `theta` means more variation between cells. No extra zero-inflation is added.
+This gives mean μ and variance μ + φμ², where φ = 1/θ is the overdispersion parameter used in the article and θ is the inverse-dispersion / shape parameter used in the simulation helper. Larger φ (smaller θ) means more variation between cells. No extra zero-inflation is added.
 
 ## Simulation 1: Composition Change
 
-One gene, two samples of 10,000 cells each, theta = 2.
+One gene, two samples of 10,000 cells each, φ = 0.5 (θ = 2).
 
 | Sample | Immune cells | Immune mu | Other-cell mu | Expected bulk mean |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ The "bulk mean" is the average count over all cells. This is a simplification: i
 - two groups with **no true difference**
 - 4 donors per group, 200 cells per donor
 - donor mean = `2 * LogNormal(0, 0.3)`
-- cell counts negative binomial around the donor mean, theta = 1
+- cell counts negative binomial around the donor mean, φ = 1.0 (θ = 1)
 
 Donors and their means are drawn afresh for every gene.
 
