@@ -44,7 +44,7 @@ This gives mean μ and variance μ + φμ², where φ = 1/θ is the overdispersi
 
 One gene, two samples of 10,000 cells each, φ = 0.5 (θ = 2).
 
-| Sample | Immune cells | Immune mu | Other-cell mu | Expected bulk mean |
+| Sample | Immune cells | Immune μ | Other-cell μ | Expected bulk mean |
 |---|---|---|---|---|
 | Healthy | 10% | 10 | 2 | 2.8 |
 | Disease | 60% | 9 | 1 | 5.8 |
